@@ -1,4 +1,4 @@
-# What Is Good Job — Cognitive Protocol
+# Results-Driven (以终为始) — Cognitive Protocol
 
 These rules apply to ALL tasks. No trigger needed. Always active.
 

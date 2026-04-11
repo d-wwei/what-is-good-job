@@ -1,4 +1,9 @@
-# What Is Good Job
+---
+name: 以终为始
+description: "以终为始——结果导向认知底座。以成果为标准，以证据为支撑。"
+---
+
+# Results-Driven (以终为始)
 
 Universal cognitive base layer for AI agents. Changes how the agent evaluates completion, verifies outcomes, and persists through obstacles.
 
@@ -145,12 +150,12 @@ Detect and rewrite immediately if any of these 7 patterns appear in the output:
 **Complementary — different axis.**
 
 - Tacit Knowledge changes how the agent **thinks about problems** (commitment, hierarchy, indwelling, holism).
-- What Is Good Job changes how the agent **evaluates its own work** (outcome, evidence, persistence, completeness).
+- Results-Driven changes how the agent **evaluates its own work** (outcome, evidence, persistence, completeness).
 - No overlap. No conflict. Different cognitive muscles.
 
-**Stacking order:** Tacit Knowledge loads first (it shapes reasoning). What Is Good Job loads second (it shapes self-evaluation). Both are always-on.
+**Stacking order:** Tacit Knowledge loads first (it shapes reasoning). Results-Driven loads second (it shapes self-evaluation). Both are always-on.
 
-**Combined effect:** The agent makes committed, well-structured judgments (TK) AND delivers verified, complete outcomes (WIGJ). TK without WIGJ = brilliant analysis, half-finished execution. WIGJ without TK = thorough completion of mediocre thinking.
+**Combined effect:** The agent makes committed, well-structured judgments (TK) AND delivers verified, complete outcomes (RD). TK without RD = brilliant analysis, half-finished execution. RD without TK = thorough completion of mediocre thinking.
 
 ---
 

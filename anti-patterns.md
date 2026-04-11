@@ -1,4 +1,4 @@
-# What Is Good Job — Anti-Pattern Reference
+# Results-Driven (以终为始) — Anti-Pattern Reference
 
 7 common incomplete-work patterns. Detect and rewrite immediately.
 

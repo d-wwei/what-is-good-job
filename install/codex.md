@@ -1,4 +1,4 @@
-# Installing What Is Good Job for Codex (OpenAI)
+# Installing Results-Driven (以终为始) for Codex (OpenAI)
 
 ## Method 1: AGENTS.md (recommended for Codex CLI)
 

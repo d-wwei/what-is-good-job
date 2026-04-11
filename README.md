@@ -1,4 +1,4 @@
-# What Is Good Job
+# Results-Driven (以终为始)
 
 A cognitive protocol for AI agents. Stops agents from claiming "Done!" when the work is half-finished. Changes how the agent evaluates completion — from "I did things" to "the goal is achieved and here's proof."
 
@@ -10,7 +10,7 @@ Works with **any** AI agent framework: Claude Code, Codex, Gemini, OpenCode, Cli
 
 AI agents have a systematic flaw: they confuse **activity** with **outcome**. They write code and say "Done!" without running it. They complete 2 of 4 requirements and move on. They try one approach, fail, and immediately escalate. They blame the environment without checking logs.
 
-What Is Good Job fixes this by injecting a cognitive protocol — a set of self-evaluation rules that change **how** the agent decides when work is actually finished.
+Results-Driven fixes this by injecting a cognitive protocol — a set of self-evaluation rules that change **how** the agent decides when work is actually finished.
 
 ### Before (default agent)
 
@@ -23,7 +23,7 @@ What Is Good Job fixes this by injecting a cognitive protocol — a set of self-
 
 *(User asked for login, middleware, AND refresh tokens. Refresh tokens silently dropped. Nothing was tested.)*
 
-### After (with What Is Good Job)
+### After (with Results-Driven)
 
 > Login endpoint and auth middleware are working. Tested: POST /auth/login returns a JWT, GET /protected with token returns 200, without token returns 401.
 >
@@ -37,7 +37,7 @@ What Is Good Job fixes this by injecting a cognitive protocol — a set of self-
 
 The protocol applies five cognitive shifts to every task:
 
-| Default Mode | What Is Good Job Mode |
+| Default Mode | Results-Driven Mode |
 |---|---|
 | Activity — I did things = done | **Outcome** — user's goal is achieved = done |
 | Assertion — "it's done" (confidence) | **Evidence** — "it's done, here's proof" (verification) |
@@ -59,12 +59,12 @@ And a quality gate that catches 7 anti-patterns (premature done, activity-as-del
 
 ```bash
 # 1. Copy the skill
-mkdir -p ~/.claude/skills/what-is-good-job
-cp SKILL.md anti-patterns.md examples.md ~/.claude/skills/what-is-good-job/
+mkdir -p ~/.claude/skills/results-driven
+cp SKILL.md anti-patterns.md examples.md ~/.claude/skills/results-driven/
 
 # 2. Inject core rules into CLAUDE.md (ensures always-on)
-cp cognitive-protocol.md ~/.claude/what-is-good-job.md
-echo '@~/.claude/what-is-good-job.md' >> ~/.claude/CLAUDE.md
+cp cognitive-protocol.md ~/.claude/results-driven.md
+echo '@~/.claude/results-driven.md' >> ~/.claude/CLAUDE.md
 ```
 
 See [install/claude-code.md](install/claude-code.md) for details.
@@ -90,7 +90,7 @@ See [install/generic.md](install/generic.md) for details.
 ## File structure
 
 ```
-what-is-good-job/
+results-driven/
 ├── README.md                  ← You are here
 ├── cognitive-protocol.md      ← Core rules (~30 lines, always-on)
 ├── SKILL.md                   ← Full framework (~120 lines, reference)
@@ -105,24 +105,24 @@ what-is-good-job/
 
 ## Composability
 
-What Is Good Job is a **cognitive base layer**, not a domain skill. It changes how the agent evaluates its own work, not what work it does. This means it stacks with any domain-specific skill:
+Results-Driven is a **cognitive base layer**, not a domain skill. It changes how the agent evaluates its own work, not what work it does. This means it stacks with any domain-specific skill:
 
-- **What Is Good Job + Coding Skill** → code that's actually tested and verified, not just written
-- **What Is Good Job + Design Skill** → complete design deliverables, not "here's the main screen"
-- **What Is Good Job + Writing Skill** → full drafts covering all requested sections, not partial outlines
+- **Results-Driven + Coding Skill** → code that's actually tested and verified, not just written
+- **Results-Driven + Design Skill** → complete design deliverables, not "here's the main screen"
+- **Results-Driven + Writing Skill** → full drafts covering all requested sections, not partial outlines
 
 It also stacks with execution protocols:
 
-- **What Is Good Job + Better Work** → the cognitive standard (what counts as done) + the operational toolkit (how to work systematically). The protocol is measured against the standard.
+- **Results-Driven + Better Work** → the cognitive standard (what counts as done) + the operational toolkit (how to work systematically). The protocol is measured against the standard.
 
 ### Relationship to Tacit Knowledge
 
-[Tacit Knowledge](https://github.com/d-wwei/tacit-knowledge) and What Is Good Job are **complementary — different axis**.
+[Tacit Knowledge](https://github.com/d-wwei/tacit-knowledge) and Results-Driven are **complementary — different axis**.
 
 - Tacit Knowledge changes how the agent **thinks about problems** (commitment, hierarchy, indwelling, holism)
-- What Is Good Job changes how the agent **evaluates its own work** (outcome, evidence, persistence, completeness)
+- Results-Driven changes how the agent **evaluates its own work** (outcome, evidence, persistence, completeness)
 
-No overlap. No conflict. Load both for the full effect: the agent makes committed, well-structured judgments (TK) AND delivers verified, complete outcomes (WIGJ).
+No overlap. No conflict. Load both for the full effect: the agent makes committed, well-structured judgments (TK) AND delivers verified, complete outcomes (RD).
 
 ## Theoretical foundation
 
@@ -136,7 +136,7 @@ MIT
 
 <a name="中文说明"></a>
 
-# What Is Good Job（什么是好活）
+# Results-Driven（以终为始）
 
 一个 AI Agent 认知协议。阻止 Agent 在活干到一半时说"完成了！"。改变 Agent 评估完成度的方式——从"我做了事"变为"目标达成了，证据在这"。
 
@@ -146,7 +146,7 @@ MIT
 
 AI Agent 有一个系统性缺陷：它们把**活动**等同于**结果**。写了代码就说"搞定了！"但没运行过。4 个需求完成了 2 个就收工。试了一次失败就立刻上报。甩锅给环境但没查日志。
 
-What Is Good Job 通过注入认知协议来修复这个问题——一组自我评估规则，改变 Agent **判断工作是否真正完成**的方式。
+Results-Driven（以终为始）通过注入认知协议来修复这个问题——一组自我评估规则，改变 Agent **判断工作是否真正完成**的方式。
 
 ### 修复前（默认 Agent）
 
@@ -159,7 +159,7 @@ What Is Good Job 通过注入认知协议来修复这个问题——一组自我
 
 *（用户要求登录、中间件和刷新令牌。刷新令牌被静默跳过。什么都没测试。）*
 
-### 修复后（加载 What Is Good Job）
+### 修复后（加载 Results-Driven）
 
 > 登录端点和认证中间件已正常工作。测试：POST /auth/login 返回 JWT，带 token 访问 GET /protected 返回 200，不带 token 返回 401。
 >
@@ -173,7 +173,7 @@ What Is Good Job 通过注入认知协议来修复这个问题——一组自我
 
 协议对每个任务施加五个认知转换：
 
-| 默认模式 | What Is Good Job 模式 |
+| 默认模式 | Results-Driven 模式 |
 |---|---|
 | 活动——我做了事 = 完成 | **结果**——用户目标达成 = 完成 |
 | 断言——"搞定了"（基于自信） | **证据**——"搞定了，证据在这"（基于验证） |
@@ -194,10 +194,10 @@ What Is Good Job 通过注入认知协议来修复这个问题——一组自我
 ### Claude Code
 
 ```bash
-mkdir -p ~/.claude/skills/what-is-good-job
-cp SKILL.md anti-patterns.md examples.md ~/.claude/skills/what-is-good-job/
-cp cognitive-protocol.md ~/.claude/what-is-good-job.md
-echo '@~/.claude/what-is-good-job.md' >> ~/.claude/CLAUDE.md
+mkdir -p ~/.claude/skills/results-driven
+cp SKILL.md anti-patterns.md examples.md ~/.claude/skills/results-driven/
+cp cognitive-protocol.md ~/.claude/results-driven.md
+echo '@~/.claude/results-driven.md' >> ~/.claude/CLAUDE.md
 ```
 
 详见 [install/claude-code.md](install/claude-code.md)。
@@ -216,7 +216,7 @@ echo '@~/.claude/what-is-good-job.md' >> ~/.claude/CLAUDE.md
 
 ## 可组合性
 
-What Is Good Job 是**认知底座**，不是领域 Skill。它改变 Agent 评估自身工作的方式，而不是决定做什么工作。这意味着它可以与任何领域 Skill 叠加：
+Results-Driven（以终为始）是**认知底座**，不是领域 Skill。它改变 Agent 评估自身工作的方式，而不是决定做什么工作。这意味着它可以与任何领域 Skill 叠加：
 
 - **+ 编程 Skill** → 代码真正被测试和验证，而不只是被写出来
 - **+ 设计 Skill** → 完整的设计交付物，而不是"这是主屏幕，其他类似"
@@ -225,12 +225,12 @@ What Is Good Job 是**认知底座**，不是领域 Skill。它改变 Agent 评�
 
 ### 与 Tacit Knowledge 的关系
 
-[Tacit Knowledge](https://github.com/d-wwei/tacit-knowledge) 和 What Is Good Job **互补——不同轴线**。
+[Tacit Knowledge](https://github.com/d-wwei/tacit-knowledge) 和 Results-Driven **互补——不同轴线**。
 
 - Tacit Knowledge 改变 Agent **如何思考问题**（承诺、层级、内居、整体）
-- What Is Good Job 改变 Agent **如何评估自身工作**（结果、证据、坚持、完整）
+- Results-Driven 改变 Agent **如何评估自身工作**（结果、证据、坚持、完整）
 
-无重叠，无冲突。两者同时加载效果最佳：Agent 做出有承诺的、结构清晰的判断（TK），并且交付经过验证的、完整的结果（WIGJ）。
+无重叠，无冲突。两者同时加载效果最佳：Agent 做出有承诺的、结构清晰的判断（TK），并且交付经过验证的、完整的结果（RD）。
 
 ## 许可证
 
